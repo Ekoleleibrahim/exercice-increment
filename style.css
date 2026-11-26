@@ -22,7 +22,7 @@ body{
 #wrapper {
     min-height: 200px;
     width: 400px;
-    border: 1px solid black;
+    border: 3px solid black;
     display: flex;
     justify-content: center;
     flex-direction: column;
@@ -51,11 +51,11 @@ svg{
     cursor: pointer;
 }
 
-.reset{
+#reset{
     background-color: red;
 }
 
-.increment,
-.decrement{
+#increment,
+#decrement{
     background-color: var(--increment-decrement);
 }
